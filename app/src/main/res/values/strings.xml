@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fulcrum</string>
+    <string name="accessibility_service_description">Optional consent-based monitoring to detect app switching during focus sessions.</string>
+</resources>
